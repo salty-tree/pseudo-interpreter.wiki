@@ -1,3 +1,3 @@
 Welcome to the pseudo-interpreter wiki!
 
-[Documentation](Documentation-Home)
+[CambridgeScript Documentation](CambridgeScript-Documentation)
