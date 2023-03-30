@@ -1,4 +1,4 @@
-### [Documentation](Documentation-Home)
+### [CambridgeScript Documentation](CambridgeScript-Documentation)
 
 - [Expressions](Expressions)
 - [Statements](Statements)
